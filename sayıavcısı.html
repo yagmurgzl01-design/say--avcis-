@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sayı Avcısı</title>
+
+        <link rel="stylesheet"
+        href="stil.css">
+    </head>
+
+    <body>
+
+        <h1>Sayı Avcısı</h1>
+        
+        <p id="bilgi">1 ile 100 arasında bir sayı tahmin et</p>
+
+        <h2 id="gizliSayi">?</h2>
+
+        <input
+        type="number"
+        id="tahminKutusu"
+        placeholder="Tahminini yaz">
+
+        <button id="tahminButonu">
+            Tahmin Et
+        </button>
+
+        <p id="mesaj">
+            Sonuç burada görünecek
+        </p>
+
+        <p>
+            Deneme
+            <span id="deneme">0</span>
+        </p>
+
+        <p>
+            Puan:
+            <span id="puan">0</span>
+        </p>
+
+        <p> 
+            Rekor:
+            <span id="rekor">0</span>
+        </p>
+
+        <button id="yeniOyun">
+            Yeni Oyun
+        </button>
+
+        <h3>Seviye</h3>
+
+        <select id="seviye">
+
+            <option>
+                Kolay (1-50)
+            </option>
+
+            <option>
+                Orta (1-100)
+            </option>
+
+            <option>
+                Zor (1-1000)
+            </option>
+
+        </select>
+
+        <script
+        src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+        <audio id="dogruSes" src="dogru.mp3"></audio>
+        
+        <audio id="yanlisSes" src="yanlis.mp3"></audio>
+
+        <script src="oyun.js"></script>
+
+    </body>
+    
+</html>

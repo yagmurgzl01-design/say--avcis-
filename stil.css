@@ -1,0 +1,164 @@
+body{
+    background: #1e1e2f;
+    font-family: Arial,
+    sans-serif;
+    text-align: center;
+    color: white;
+    padding-top: 40px;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+p {
+   font-size: 20px; 
+   margin: 15px;
+}
+
+h2 {
+    font-size: 60px;
+    margin: 25px;
+}
+
+input {
+    width: 220px;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+}
+
+button {
+    display: block;
+    margin: 15px auto;
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    background: #4caf50;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05)
+}
+
+select {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding-top:  20px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 50px;
+    }
+
+    input {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    button {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    select {
+        width: 80%;
+        font-size: 18px;
+    }
+}
+
+button:active {
+    transform: scale(0.95)
+}
+
+@keyframes kazanAnimasyon { 0% {
+    transform: scale(0);
+    opacity: 0;
+}
+
+50% {
+    transform: scale(1.2);
+}
+
+100% {
+    transform: scale(1);
+    opacity: 1;
+}
+}
+
+.kazandi {
+    animation: kazanAnimasyon 0.6s ease;
+}
+
+@keyframes parlama {
+    0% {
+        text-shadow: 0 0 5px gold;
+    }
+
+    50% {
+        text-shadow: 0 0 25px yellow, 0 0 40px orange;
+    }
+
+    100% {
+        text-shadow: 0 0 5px gold;
+    }
+}
+
+.kazandi {
+    animation: kazanAnimasyon 0.6s ease, parlama 1.5s infinite
+}
+
+@keyframes titreme {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+    100% { transform: translateX(0); }
+}
+
+.titres {
+    animation: titreme 0.3s;
+}
+
+#seviye {
+    background: #34495e;
+    color: white;
+    border: 2px solid #4caf50;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(76,175,80,0.5);
+}
+
+#seviye:hover {
+    transform: scale(1.05);
+}
+
+#seviye {
+
+margin-top: -10px;
+
+margin-bottom: 10px;
+
+}
